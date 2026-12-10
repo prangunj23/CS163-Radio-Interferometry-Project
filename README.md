@@ -12,7 +12,7 @@ Data and checkpoints are not in this repo. Notebooks that start with `from googl
 |---|---|
 | `Aman Notebooks/Aman_Viz.ipynb` | Antenna layout, \((u,v)\) coverage, and dirty images from the Drive tensors. Uses `pyuvdata`. |
 | `Aman Notebooks/Data_Generation_Aman.ipynb` | Reads the uvfits/calfits data, plots calibrated skies and random gains, and builds the tensor datasets. |
-| `Aman Notebooks/MLP_Final.ipynb` | Empty file. |
+| `Aman Notebooks/MLP_Final.ipynb` | Runs grid test and tests the chosen model on the dataset. |
 | `Pranit Notebooks/GnnCAL.ipynb` | Blind gain graph network. Antennas are nodes, baselines are edges, and the network corrects a rank-1 start. Copies `cs163_tensors` off Drive. |
 | `Pranit Notebooks/random_cross_model.py` | Wide MLP on the full 214-antenna cross dataset (`cs163_vis.h5`, `cs163_gains.h5`). Gain loss plus product loss, with on-the-fly gain re-drawing. |
 | `michael_notebooks/MG_AntennaMLP_Pipeline.ipynb` | Colab training pipeline for AntennaMLP: train, plot predicted gains, and compare dirty images. |
